@@ -2,7 +2,8 @@ FROM docker.m.daocloud.io/library/python:3.12-alpine
 ENV TZ=Asia/Shanghai \
     PYTHONUNBUFFERED=1 \
     YSP_DATA_DIR=/app/data
-RUN apk add --no-cache nodejs ffmpeg tzdata ca-certificates && \
+RUN sed -i 's#https://dl-cdn.alpinelinux.org#https://mirrors.aliyun.com#g' /etc/apk/repositories && \
+    apk add --no-cache nodejs ffmpeg tzdata ca-certificates && \
     cp /usr/share/zoneinfo/Asia/Shanghai /etc/localtime && \
     echo "Asia/Shanghai" > /etc/timezone && \
     mkdir -p /app /app/data
