@@ -95,6 +95,24 @@ PHOENIX_SOURCES = (
         'https://cdn6.cc.cd/163189/fhzx',
         'http://r.jdshipin.com/0Rp07',
     )),
+    # 20261230 实测并入：4 条 1080p 快线（命中现有频道，成为首选线路）
+    ('VIUTV', '香港', ('http://120.234.44.98:18180/TV00000000000000000037@HHZT',)),
+    ('翡翠台', '香港', ('http://120.234.44.98:18180/TV00000000000000000032@HHZT',)),
+    ('明珠台', '香港', ('http://120.234.44.98:18180/TV00000000000000000035@HHZT',)),
+    ('无线新闻台', '香港', ('http://120.234.44.98:18180/TV00000000000000000034@HHZT',)),
+    # 20261230 实测并入：新增频道（全部在路由器真实出口确认视频轨）
+    ('纬来育乐', '台湾', ('http://zby.lskk.top/cdnlive.php?mode=play&id=74cc4c3b644c367a8b56dea754e67692&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3',)),
+    ('纬来日本', '台湾', ('http://50.7.38.210:8072/videolandjapan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=6ad55b92dd6a7921ca',)),
+    ('纬来体育', '台湾', ('http://50.7.38.210:8072/videolandsport/playlist.m3u8',)),
+    ('纬来综合', '台湾', ('http://50.7.38.210:8072/videolandzonghe/playlist.m3u8',)),
+    ('八大第一', '台湾', ('http://50.7.38.210:8072/badafirst/playlist.m3u8',)),
+    ('东森幼幼', '台湾', ('http://50.7.38.210:8072/yoyo_twn/playlist.m3u8',)),
+    ('中天综合', '台湾', ('http://50.7.38.210:8072/ctizhonghe/playlist.m3u8',)),
+    ('三立iNEWS', '台湾', ('http://50.7.38.210:8072/ctiasia_twn/playlist.m3u8',)),
+    ('三立台湾', '台湾', ('http://50.7.38.210:8072/sanlitaiwan/playlist.m3u8',)),
+    ('好消息2真理造就', '台湾', ('http://50.7.38.210:8072/good2_twn/playlist.m3u8',)),
+    ('东森美洲', '台湾', ('http://38.64.72.148/hls/modn/list/2015/chunklist0.m3u8',)),
+    ('澳门资讯', '澳门', ('https://live5.tdm.com.mo/ch5/info_ch5.live/chunklist_w1574417638.m3u8',)),
 )
 # 实测验证可用线路（20261221）：key=(地区, _dedupe_key)，只补候选，不改频道结构。
 # 增量=原网关不可播、该线路路由器侧实测可播；加速=原可播但该线路明显更快。
