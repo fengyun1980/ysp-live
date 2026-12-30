@@ -113,6 +113,10 @@ PHOENIX_SOURCES = (
     ('好消息2真理造就', '台湾', ('http://50.7.38.210:8072/good2_twn/playlist.m3u8',)),
     ('东森美洲', '台湾', ('http://38.64.72.148/hls/modn/list/2015/chunklist0.m3u8',)),
     ('澳门资讯', '澳门', ('https://live5.tdm.com.mo/ch5/info_ch5.live/chunklist_w1574417638.m3u8',)),
+    # 20261230 补并入：ngo5/IPTV 实测两轮可播 + ffprobe 复核
+    ('TVBS亚洲', '台湾', ('http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8',)),
+    ('东森超视', '台湾', ('http://38.64.72.148:80/hls/modn/list/2013/playlist.m3u8',)),
+    ('环球电视', '综合', ('http://utv1.hqtvzb.com:9999/hls/world.m3u8',)),
 )
 # 实测验证可用线路（20261221）：key=(地区, _dedupe_key)，只补候选，不改频道结构。
 # 增量=原网关不可播、该线路路由器侧实测可播；加速=原可播但该线路明显更快。
