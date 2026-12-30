@@ -138,7 +138,7 @@ sh -c "$(wget -O- https://raw.githubusercontent.com/tmxk2020/ysp-live/main/insta
 
 - ⭐ **点个 Star**：右上角 ⭐ 是最直接的鼓励，也帮助更多人发现这个项目；
 - ❤️ **支持维护**：[爱发电 · 支持项目持续维护](https://afdian.com/a/tmxk2026/plan)（GitHub 页面右上角 **Sponsor** 按钮也指向这里）；
-- 💬 **进群交流**：[Telegram 频道 TMXKの分享](https://t.me/tmxktg)；海外扩展 token 可向 [@DAHENGTMXK_BOT](https://t.me/DAHENGTMXK_BOT) 发送 `token` 获取，或参与 [B站抽奖](https://www.bilibili.com/toy/tmxktree/index.html)；
+- 💬 **进群交流**：[Telegram 频道 TMXKの分享](https://t.me/tmxktg)；海外扩展 token 可向 [@DAHENGTMXK_BOT](https://t.me/DahengTMXK_bot?start=_tgr_lfQusX0zYWE1) 发送 `token` 获取，或参与 [B站抽奖](https://www.bilibili.com/toy/tmxktree/index.html)；
 - 📺 **无设备也能看**：没有设备部署的朋友，可用 [国内 / 海外 / 全部云订阅接口](https://tmxk.pp.ua/d/174)，支持项目维护后自动获取专属 Key。
 
 ## 更多内容请关注
